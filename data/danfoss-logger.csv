@@ -59413,3 +59413,17 @@
 "Stube","humidity_value",2027-01-01 01:02:01.064,427
 "Eltern-Schlafzimmer","temp_current",2027-01-01 01:02:01.064,202
 "Eltern-Schlafzimmer","humidity_value",2027-01-01 01:02:01.064,525
+"Kinderzimmer","temp_current",2027-01-01 02:02:08.874,209
+"Kinderzimmer","humidity_value",2027-01-01 02:02:08.874,492
+"Schrank","temp_current",2027-01-01 02:02:08.874,192
+"Schrank","humidity_value",2027-01-01 02:02:08.874,554
+"Grosses-Badezimmer","temp_current",2027-01-01 02:02:08.874,204
+"Grosses-Badezimmer","humidity_value",2027-01-01 02:02:08.874,444
+"Spielzimmer","temp_current",2027-01-01 02:02:08.874,210
+"Spielzimmer","humidity_value",2027-01-01 02:02:08.874,433
+"Fisch-Badezimmer","temp_current",2027-01-01 02:02:08.874,209
+"Fisch-Badezimmer","humidity_value",2027-01-01 02:02:08.874,429
+"Stube","temp_current",2027-01-01 02:02:08.874,208
+"Stube","humidity_value",2027-01-01 02:02:08.874,437
+"Eltern-Schlafzimmer","temp_current",2027-01-01 02:02:08.874,201
+"Eltern-Schlafzimmer","humidity_value",2027-01-01 02:02:08.874,552
